@@ -16,8 +16,11 @@ server:
             - /test-resources
           url: https://ui5.sap.com
         backend:
-          - path: /here
-            url: http://localhost
+          - path: /sap
+            url: https://98f80134-3478-4e7a-9b22-1ddc908b71a0.abap.eu10.hana.ondemand.com
+            authenticationType: reentranceTicket
+            params:
+              sap-client: "100"
     - name: fiori-tools-appreload
       afterMiddleware: compression
       configuration:

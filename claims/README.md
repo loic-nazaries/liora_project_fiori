@@ -29,7 +29,9 @@ Submit and review invoice claims and track their status.
     npm start
 ```
 
-- It is also possible to run the application using mock data that reflects the OData Service URL supplied during application generation.  In order to run the application with Mock Data, run the following from the generated app root folder:
+    This uses the configured ABAP Cloud service and requires an authorized SAP Fiori tools system connection with reentrance-ticket authentication. Changes in the app affect live data.
+
+- To run the application with mock data instead, run the following from the generated app root folder:
 
 ```
     npm run start-mock

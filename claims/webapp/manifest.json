@@ -24,7 +24,7 @@
         }
       },
       "mainService": {
-        "uri": "/here/goes/your/serviceurl/",
+        "uri": "/sap/opu/odata4/sap/zui_z2384custclaims_o4/srvd/sap/zui_z2384custclaims_o4/0001/",
         "type": "OData",
         "settings": {
           "annotations": [
