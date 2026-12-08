@@ -1,0 +1,19 @@
+{
+  "tiles": [
+    {
+      "semanticObject": "LioraCustomer",
+      "action": "manage",
+      "rootPath": "./apps/customers/"
+    },
+    {
+      "semanticObject": "LioraInvoice",
+      "action": "manage",
+      "rootPath": "./apps/invoices/"
+    },
+    {
+      "semanticObject": "LioraClaim",
+      "action": "manage",
+      "rootPath": "./apps/claims/"
+    }
+  ]
+}

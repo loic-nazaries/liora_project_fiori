@@ -1,0 +1,14 @@
+{
+  "name": "liora-launchpad",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Local Fiori Launchpad sandbox for the Liora applications.",
+  "devDependencies": {
+    "@sap/ux-ui5-tooling": "1",
+    "@ui5/cli": "^4.0.33"
+  },
+  "scripts": {
+    "start": "fiori run --port 18080 --open \"index.html\""
+  },
+  "sapux": true
+}

@@ -1,0 +1,20 @@
+{
+  "_version": "1.89.0",
+  "sap.app": {
+    "id": "liora.launchpad",
+    "type": "application",
+    "title": "Liora Launchpad",
+    "applicationVersion": {
+      "version": "0.0.1"
+    }
+  },
+  "sap.ui5": {
+    "dependencies": {
+      "minUI5Version": "1.154.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ushell": {}
+      }
+    }
+  }
+}

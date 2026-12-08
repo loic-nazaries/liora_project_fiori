@@ -1,0 +1,32 @@
+specVersion: "4.0"
+metadata:
+  name: liora.launchpad
+type: application
+server:
+  customMiddleware:
+    - name: fiori-tools-servestatic
+      afterMiddleware: compression
+      configuration:
+        paths:
+          - path: /apps/customers
+            src: ../customers/webapp
+          - path: /apps/invoices
+            src: ../invoices/webapp
+          - path: /apps/claims
+            src: ../claims/webapp
+    - name: fiori-tools-proxy
+      afterMiddleware: compression
+      configuration:
+        ignoreCertErrors: false
+        ui5:
+          path:
+            - /resources
+            - /test-resources
+          url: https://ui5.sap.com
+          version: 1.154.0
+        backend:
+          - path: /sap
+            url: https://98f80134-3478-4e7a-9b22-1ddc908b71a0.abap.eu10.hana.ondemand.com
+            authenticationType: reentranceTicket
+            params:
+              sap-client: "100"
