@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Dec 07 2026 22:00:56 GMT+0100 (Central European Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "File",
+    "metadataFilename": "customers-metadata.xml",
+    "serviceUrl": "/here/goes/your/serviceurl/",
+    "appName": "customers",
+    "appTitle": "Customers",
+    "appDescription": "Create and maintain customer identity and contact details.",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.154.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.33.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Customers"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

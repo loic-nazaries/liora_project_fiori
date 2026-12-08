@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Dec 08 2026 09:31:14 GMT+0100 (Central European Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "File",
+    "metadataFilename": "invoices-metadata.xml",
+    "serviceUrl": "/here/goes/your/serviceurl/",
+    "appName": "invoices",
+    "appTitle": "Invoices",
+    "appDescription": "Manage invoices linked to customers.",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.154.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.33.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Invoices"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
